@@ -1,0 +1,48 @@
+﻿node : file:///C:/Users
+/Ankit/Desktop/Hospital
+ity/hospital-system/bac
+kend/routes/aiChatRoute
+s.js:3
+At line:1 char:1
++ node server.js > 
+out.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (file:///C:/Us   
+ er...ChatRoutes.js    
+:3:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+import authMiddleware 
+from '../middleware/aut
+hMiddleware.js';
+       ^^^^^^^^^^^^^^
+SyntaxError: The 
+requested module '../mi
+ddleware/authMiddleware
+.js' does not provide 
+an export named 
+'default'
+    at 
+ModuleJob._instantiate 
+(node:internal/modules/
+esm/module_job:180:21)
+    at async 
+ModuleJob.run (node:int
+ernal/modules/esm/modul
+e_job:263:5)
+    at async onImport.t
+racePromise.__proto__ (
+node:internal/modules/e
+sm/loader:578:26)
+    at async asyncRunEn
+tryPointWithESMLoader (
+node:internal/modules/r
+un_main:116:5)
+
+Node.js v22.14.0
